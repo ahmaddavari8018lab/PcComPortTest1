@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "D:\\AHD Projects\\Cpp Project\\MySerialTest3\\main.cpp",
+                "C:\\serialib\\lib\\serialib.cpp",
+                "-o",
+                "D:\\AHD Projects\\Cpp Project\\MySerialTest3\\MySerialTest3.exe",
+                "-I", "C:\\serialib\\lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
